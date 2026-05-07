@@ -100,7 +100,7 @@ export default function OperatingSystem() {
           Operation In One Place
         </h2>
         <p className="max-w-2xl mx-auto font-medium text-[20px] leading-[112%] text-white/80">
-          ClipsOS is the command layer behind everything we do. Strategy,
+          AuthorityOS is the command layer behind everything we do. Strategy,
           production, distribution, and performance. All connected, all in one
           place, all working for you.
         </p>

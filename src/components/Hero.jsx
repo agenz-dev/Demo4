@@ -74,7 +74,7 @@ export default function Hero() {
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6, delay: 0.5 }}
       >
-        ClipsOS captures your expertise and transforms it into strategic content
+        AuthorityOS captures your expertise and transforms it into strategic content
         designed to generate visibility, trust, and inbound demand.
       </motion.p>
 
@@ -88,7 +88,7 @@ export default function Hero() {
         <a href="#contact" className="w-full sm:w-auto relative group">
           <span className="absolute inset-0 rounded-xl bg-[#fbe9ff] blur-lg opacity-40 group-hover:opacity-60 transition-opacity duration-300" />
           <span className="relative block cta-shine-light px-8 py-3.5 rounded-xl font-bold">
-            Apply for ClipsOS™
+            Apply for AuthorityOS™
           </span>
         </a>
         <a

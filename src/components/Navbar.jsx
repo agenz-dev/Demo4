@@ -37,10 +37,10 @@ export default function Navbar() {
           >
             {/* Logo */}
             <a href="#" className="flex items-center gap-3 text-white" onClick={(e) => { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }) }}>
-              <span className="font-black text-[26px] tracking-tight">ClipsOS</span>
+              <span className="font-black text-[26px] tracking-tight">AuthorityOS</span>
               <div className="flex flex-col">
                 <span className="text-[8px] text-white/70 uppercase tracking-widest leading-none">Powered by</span>
-                <span className="text-sm font-semibold italic">TheClipsAgency</span>
+                <span className="text-sm font-semibold italic">TheAuthorityAgency</span>
               </div>
             </a>
 

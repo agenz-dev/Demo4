@@ -30,7 +30,7 @@ export default function Footer() {
           <div className="lg:col-span-4">
             <a href="#" className="inline-block mb-5">
               <span className="text-2xl font-black italic tracking-tight text-[#080617]">
-                TheClipsAgency
+                TheAuthorityAgency
               </span>
             </a>
             <p className="text-[#080617]/60 text-sm leading-relaxed max-w-xs mb-6 tracking-tight">
@@ -106,9 +106,9 @@ export default function Footer() {
 
         {/* Bottom row */}
         <div className="flex flex-col sm:flex-row justify-between items-center gap-4 text-sm text-[#080617]/50">
-          <p className="tracking-tight">© 2026 TheClipsAgency. All rights reserved.</p>
+          <p className="tracking-tight">© 2026 TheAuthorityAgency. All rights reserved.</p>
           <p className="tracking-tight">
-            Made with <span className="text-red-500">❤</span> in Dubai
+            Made with <span className="text-red-500">❤</span> with Agen-Z
           </p>
         </div>
       </div>
